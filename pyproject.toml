@@ -1,14 +1,12 @@
 [tool.poetry]
-packages = [{include = "src"}]
+packages = [{ include = "src" }]
 package-mode = false
 
 [project]
 name = "ibkr-buddy"
 version = "0.1.0"
 description = ""
-authors = [
-    {name = "Your Name",email = "you@example.com"}
-]
+authors = [{ name = "Simon", email = "simon@signific.se" }]
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -23,7 +21,4 @@ requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.pytest.ini_options]
-filterwarnings = [
-    "error",
-    "ignore::DeprecationWarning",
-]
+filterwarnings = ["error", "ignore::DeprecationWarning"]
